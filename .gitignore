@@ -5,7 +5,11 @@ __pycache__/
 .ruff_cache/
 .ipynb_checkpoints/
 .venv/
+.coverage
+.coverage.*
+.mypy_cache/
+.tox/
+.nox/
+htmlcov/
 build/
 dist/
-IMPLEMENTATION_PLAN.md
-
